@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Novel Writing Skills">
+  <rect width="1200" height="320" fill="#FFFFFF"/>
+
+  <!-- Top & bottom hairline rules -->
+  <rect x="0" y="0" width="1200" height="3" fill="#000000"/>
+  <line x1="0" y1="319.5" x2="1200" y2="319.5" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Left Swiss index column (cols 1-2) -->
+  <rect x="56" y="48" width="14" height="14" fill="#DC2626"/>
+  <text x="56" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000" letter-spacing="1.5">
+    EN / ID
+  </text>
+
+  <!-- Compact content table -->
+  <line x1="56" y1="114" x2="196" y2="114" stroke="#000000" stroke-width="1"/>
+
+  <text x="56" y="138" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#DC2626">EN</text>
+  <text x="196" y="138" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#000000">10 Unified</text>
+  <line x1="56" y1="152" x2="196" y2="152" stroke="#E5E7EB" stroke-width="1"/>
+
+  <text x="56" y="176" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">ID</text>
+  <text x="196" y="176" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#000000">10 Unified</text>
+  <line x1="56" y1="190" x2="196" y2="190" stroke="#E5E7EB" stroke-width="1"/>
+
+  <text x="56" y="214" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#4B5563">ID</text>
+  <text x="196" y="214" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4B5563">65 Modular</text>
+  <line x1="56" y1="228" x2="196" y2="228" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Vertical column divider -->
+  <line x1="220" y1="48" x2="220" y2="272" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Main stacked Swiss display typography (cols 3-12) -->
+  <text x="260" y="128" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#000000" letter-spacing="-2.5">
+    Novel Writing
+  </text>
+  <text x="260" y="206" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#000000" letter-spacing="-2.5">
+    Skills<tspan fill="#DC2626">.</tspan>
+  </text>
+
+  <!-- Bottom editorial metadata row -->
+  <line x1="260" y1="238" x2="1144" y2="238" stroke="#000000" stroke-width="1"/>
+  <text x="260" y="268" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4B5563" letter-spacing="1.2">
+    PROSE · PLANNING · CONTINUITY · PUBLISHING
+  </text>
+  <text x="1144" y="268" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#000000" letter-spacing="0.5">
+    @nnnarendra
+  </text>
+</svg>
