@@ -195,7 +195,7 @@ The `premise` field in `story.md` is a controlling idea (value + cause), not a l
 
 ### 5. Set the stakes
 
-Write stakes at three levels (see `references/premise-tests.md`): external (what is lost in the story's physical world), relational (who is lost or betrayed), and internal (who the protagonist becomes if they fail). At least two levels must be concrete and personal.
+Write stakes at three levels (see `references/premise-tests.md`): external (what is lost in the story's physical world), relational (who is lost or betrayed), and internal (who the protagonist becomes if they fail). At least two levels must be concrete and personal. Pair this with **narrative rarity calibration (*StoryScope*)** suited to the project lane: for *commercial web serials*, keep action payoffs sharp while planning at least one independent subplot that cuts across the main line and avoiding frictionless conflict resolution; for *general, psychological, literary, or mystery fiction*, consider non-linear temporal structuring or an ending that preserves moral ambiguity.
 
 ### 6. Choose the `form`
 
@@ -277,7 +277,8 @@ Turns a concept into an actionable, multi-layered outline so long-running serial
 - **Core Conflict**: The central spine driving the entire book (Protagonist vs. what overarching force/stakes).
 - **Growth Arc & Power Scale**: How the protagonist evolves in both capability and mindset from A to Z; establish the **power system / progression tiers** upfront and archive them to prevent power creep (see `revision-and-continuity` (`memory`) / `references/project-memory.md`).
 - **Major Climax Cadence**: One volume-level climax every 60,000–120,000 words (identity reveal / faction reversal / decisive triumph over a major rival).
-- **Endgame**: Closing resolution + answers to the main plot mysteries.
+- **Endgame**: Closing resolution + answers to the main plot mysteries (for general or literary fiction, deliberate moral/interpretive ambiguity can replace a neatly tied bow).
+- **Independent Subplot Web (Anti-Single-Track)**: Plan at least 1–2 active subplots carried by supporting cast or factions with their own agendas that collide with or complicate the main plot (countering AI fiction's ~79% zero-subplot bias).
 - **Master Foreshadowing Ledger**: ID + setup chapter → payoff chapter + priority tier (essential to prevent loose threads in long serials).
 
 ### Layer 2: Volume / Arc Outline (Each Volume = One Complete Payoff Cycle)
@@ -308,6 +309,7 @@ For each chapter, provide:
 - **Uninterrupted Payoff Flow**: Verify an emotional release or payoff beat at least every 2–3 chapters (and in every chapter for fast-paced serials).
 - **Every Setup Must Pay Off**: Every planted clue, vow, or hook must have a planned payoff entry in the master ledger.
 - **Pacing Breathers**: After peak tension (a major battle, heist, or reversal), insert a brief, purposeful breather (character bonding, slice-of-life, or aftermath) before tightening the screws again.
+- **Anti-Convergence Structural Design (*StoryScope*)**: Break the repetitive *"problem → quick analysis → clean resolution"* chapter loop. Depending on the lane, weave in subplot collisions, scene ellipsis, or lingering unresolved cost so the narrative avoids clustering around AI's predictable ~0.49 rarity mean. Commercial web serials still prioritize clear progression and decisive payoffs, while general/literary/mystery books can push temporal complexity and ambiguity further.
 
 ## Next Steps
 Chapter outline ready → draft prose with `chapter-drafting` (`expand`); sharpen specific payoff beats with `dialogue-and-emotion` (`shuangdian`); check reader retention with `editorial-and-review` (`review`); audit logic, timeline, and power-scale consistency across long books with `revision-and-continuity` (`continuity`).
@@ -350,7 +352,7 @@ A story project must exist (created via `novel-orchestrator` (`story-init`)). Co
 
 1. Read `story.md` for genre, theme, and `form` (`novel`, `novella`, `novelette`, `short-story`, `flash`, `serial`, `picture-book`, `chapter-book`, `poetry-collection`). Poetry collections do not use plot beats: use `genre-and-adaptation` (`verse-craft`) for those. For `short-story` and `flash`, use `references/short-story-form.md` instead of a multi-act beat sheet.
 2. Reference `references/structure-models.md` for available structure models.
-3. Recommend a structure suited to the genre (default to three-act structure if unsure). If the author wants to design the entire book top-down before drafting, or asks for the Snowflake Method, follow `references/snowflake.md` over the chosen structure.
+3. Recommend a structure suited to the genre (default to three-act structure if unsure). If the author wants to design the entire book top-down before drafting, or asks for the Snowflake Method, follow `references/snowflake.md` over the chosen structure. For general, mystery, or psychological fiction, also consider non-linear temporal complexity (asymmetric flashbacks, deliberate event ellipsis, or delayed perspective reveals) rather than strict linear chronology.
 4. Update the `structure` field in `plot/_index.md` frontmatter.
 5. Fill out the story structure section with a beat sheet.
 6. Once outlining assigns beats to chapters, record them on each chapter's `beat` field (see *Recording Beats on Chapters*).

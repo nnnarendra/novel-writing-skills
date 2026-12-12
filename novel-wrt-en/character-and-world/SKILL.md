@@ -36,7 +36,7 @@ Web novel and commercial fiction characters do not need excessive complexity, bu
 - **Signature Hook**: One memorable anchor (a dry verbal habit, physical tell, or uncompromising personal code)
 - **Reader Immersion**: Action/progression lanes generally ask the reader to feel *"I want to be them or watch them win"*; romance/emotional drama lanes ask the reader to feel *"I feel what they feel and ache for their connection"* (see `references/channel-guide.md`)
 - **Agency**: The protagonist must drive decisions on their own rather than being passively dragged along by their special advantage or plot convenience
-- **One Irrational Flaw (Human Texture)**: Give the protagonist an obsession, stubborn streak, or reckless loyalty—"knowing it's a bad move and doing it anyway" makes them human; hyper-rational perfection reads like AI output (see `human-novel-writing`)
+- **One Irrational Flaw & Anti-Alignment Bias (Human Texture)**: Give the protagonist an obsession, stubborn streak, selfish bias, or reckless loyalty—"knowing it's a bad move and doing it anyway" without immediately repenting or reconciling in the next paragraph makes them human; hyper-rational, morally sanitized perfection reads like AI output (see `human-novel-writing`)
 - **Growth Arc**: How their worldview and flaws evolve from start to finish (not merely scaling up in power)
 - **Synergy with Special Advantage**: Align personality and temperament with their cheat/advantage (see `goldfinger` in this skill and `references/goldfinger-types.md`)
 
@@ -47,7 +47,7 @@ Web novel and commercial fiction characters do not need excessive complexity, bu
 - **Tiered Escalation**: Local rivals → mid-tier powerbrokers → overarching endgame threat
 
 ### Supporting Cast / Romantic Pairing
-- Every supporting character needs a clear narrative role (plot catalyst, foil, confidant, comic relief), not interchangeable filler
+- Every supporting character needs a clear narrative role (plot catalyst, foil, confidant, comic relief) plus an **independent off-screen agenda or subplot** outside the protagonist's orbit, rather than waiting around as interchangeable plot props
 - Romantic pairings thrive on relational tension: unspoken stakes, status asymmetry, or push-pull pacing (for chemistry and dialogue depth, see `dialogue-and-emotion`)
 
 ## Output: Character Card

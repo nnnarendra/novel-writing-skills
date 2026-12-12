@@ -47,7 +47,7 @@ Tetapkan satu **sidik jari bahasa** untuk tiap tokoh utama: gaya bicara (kasar /
 ### Prinsip
 - **Lisan > Kaku:** *"Cuma segini?"* jauh lebih kuat daripada *"Kekuatanmu hanya sebatas ini saja."*
 - **Tersirat > Blak-blakan:** Kalimat yang menyimpan maksud di balik kata menciptakan ketegangan.
-- **Ruang Jeda > Menjelaskan Tuntas:** Jangan mengurai seluruh emosi sampai habis.
+- **Ruang Jeda > Menjelaskan Tuntas:** Jangan mengurai seluruh emosi sampai habis, dan jangan memaksakan dialog selalu berujung klarifikasi rapi atau pengucapan tema secara blak-blakan (biarkan kesalahpahaman, pengelakan, dan agenda terpisah tetap menggantung bila sesuai karakter).
 - **Satu Tokoh Satu Suara:** Basmi penyakit semua tokoh satu nada.
 - Kutipan ikonik harus jarang dan tajam; terlalu banyak terkesan dibuat-buat.
 
@@ -83,16 +83,18 @@ Jangan beri tahu pembaca *"apa yang tokoh rasakan"*, melainkan tampilkan **"apa 
 3. **Ganti:** Gantikan kalimat blak-blakan itu dengan 1–2 detail konkret, tambahkan satu baris makna tersirat bila perlu, dan **hapus kalimat *"Aku sangat X"*** tersebut. Berikan perbandingan "Asli → Revisi".
 
 #### Menulis Adegan Baru
-Tulis langsung melalui **6 jalur ekspresi** (pilih 1–2 yang paling tepat, jangan ditumpuk semua):
+Tulis langsung melalui **7 jalur ekspresi** (pilih 1–2 yang paling tepat, jangan ditumpuk semua):
 1. Mimik / ekspresi mikro
 2. Gerakan kecil
-3. Reaksi fisiologis
-4. Subteks dialog
+3. Reaksi fisiologis *(gunakan hemat—hindari klise berulang seperti dada sesak atau napas tertahan)*
+4. Subteks dialog atau pengalihan topik
 5. Penopang benda / detail lingkungan (secukupnya)
 6. Ruang jeda
+7. Respons kognitif salah fokus / lugas *(mengurus hal remeh di tengah krisis, salah hitung, atau pengakuan batin kering tanpa dramatisasi)*
 
 ### Aturan Baku
 - **1–2 detail tepat sudah cukup:** Jangan menumpuk lima gerakan sekaligus (menumpuk malah terkesan berlebihan dan berbau AI).
+- **Waspadai Jebakan Sensasi Tubuh Klise (*Sensory Cliché Trap*):** Riset *StoryScope* menunjukkan model AI modern justru terdeteksi karena **terlalu sering menerjemahkan setiap emosi menjadi gejala fisik berulang** (*dada mengencang, napas tertahan, keringat dingin, buku jari memutih, geraham mengeras*). Imbangi dengan jalur kognitif, tindakan salah fokus, pengakuan lugas yang kering, atau obrolan sepele yang menampakkan penyangkalan.
 - **Tahan diri:** Emosi orang dewasa sering dipendam; makin tertahan, makin menusuk (terutama pada adegan menyayat hati dalam fiksi drama atau romansa). *"Aku capek"* jauh lebih pedih daripada meraung.
 - **Latar lingkungan harus konkret dan ringan:** Jangan berubah menjadi majas tanpa alasan (*"Teh di cangkir itu sudah lama dingin, dan dia tetap tak menyentuhnya"* jauh lebih kuat daripada *"hatinya bagai diiris sembilu"*).
 - Adegan laga atau pembalikan telak ber-*pacing* kilat boleh lebih lugas sesuai tempo adegan, tidak harus selalu serba tersamar.

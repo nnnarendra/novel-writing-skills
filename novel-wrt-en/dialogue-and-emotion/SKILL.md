@@ -47,7 +47,7 @@ Give every recurring speaker a distinct **voice fingerprint**: register (blunt /
 ### Principles
 - **Spoken > Scripted:** *"That's it?"* hits harder than *"Is that truly the extent of your ability?"*
 - **Subtext > On-the-Nose:** Lines hiding an unspoken agenda generate tension automatically.
-- **Silence > Over-Explaining:** Leave room for the reader to feel what went unsaid.
+- **Silence > Over-Explaining:** Leave room for the reader to feel what went unsaid, and resist forcing every conversation into tidy clarification or on-the-nose thematic takeaways (let misunderstandings, evasions, and competing agendas linger when true to character).
 - **One Character, One Voice:** Stamp out uniform cast cadence.
 - Keep iconic lines rare and earned; too many turns the page into a quote calendar.
 
@@ -83,16 +83,18 @@ Stop telling readers *what the character feels*; show **what happens in their bo
 3. **Replace:** Swap the summary sentence for 1–2 sharp physical/environmental details plus subtext if needed, and **delete the announced emotion**. Present "Original → Revised".
 
 #### Drafting Fresh Scenes
-Write directly through **6 expression channels** (pick 1–2 per beat—never stack all six):
+Write directly through **7 expression channels** (pick 1–2 per beat—never stack all seven):
 1. Micro-expression
 2. Small physical gesture
-3. Physiological reaction
-4. Dialogue subtext
+3. Physiological reaction *(use sparingly—do not spam repetitive chest-tightening or breath-hitching clichés)*
+4. Dialogue subtext or deliberate deflection
 5. Object / environment anchor (light touch)
 6. Silence / hesitation
+7. Misfocused cognitive response / dry candor *(obsessing over trivia during grief, miscounting change, or a blunt unembellished admission)*
 
 ### Ground Rules
 - **1–2 sharp details are plenty:** Piling five physical tells into one paragraph reads melodramatic and AI-generated.
+- **Watch the Bodily-Sensation Cliché Trap:** *StoryScope* findings show modern LLMs betray themselves by **over-indexing on physical metaphors and bodily symptoms** (*chest tightening, breath hitching, white knuckles, cold sweat*). Balance physical beats with cognitive distraction, dry understatement, mundane chores in crisis, or direct bluntness when honest.
 - **Restraint cuts deeper:** Adults rarely narrate their own heartbreak cleanly; underplaying grief or exhaustion (*"I'm tired"*) often hurts far more than screaming.
 - **Keep environmental anchors concrete and light:** Don't inflate props into heavy-handed metaphors (*"The tea in his mug had gone cold an hour ago, untouched"* beats *"his heart felt sliced by invisible blades"*).
 - High-speed action or decisive turnabout scenes can stay punchier and more direct to preserve tempo.

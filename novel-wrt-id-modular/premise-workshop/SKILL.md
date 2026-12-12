@@ -44,7 +44,7 @@ Kolom `premise` di `story.md` adalah gagasan pengendali (nilai + penyebab), buka
 
 ### 5. Tetapkan taruhan (*stakes*)
 
-Tulis taruhan pada tiga tingkat (lihat `references/premise-tests.md`): eksternal (apa yang hilang di dunia nyata cerita), relasional (siapa yang hilang atau dikhianati), dan internal (menjadi seperti apa protagonis jika gagal). Minimal dua tingkat harus konkret dan personal.
+Tulis taruhan pada tiga tingkat (lihat `references/premise-tests.md`): eksternal (apa yang hilang di dunia nyata cerita), relasional (siapa yang hilang atau dikhianati), dan internal (menjadi seperti apa protagonis jika gagal). Minimal dua tingkat harus konkret dan personal. Tetapkan pula **kalibrasi kelangkaan naratif (*StoryScope*)** sesuai sasaran karya: untuk *web novel komersial*, jaga kepuasan aksi tetap tegas namun siapkan minimal satu subalur independen yang menggesek plot utama dan hindari solusi konflik yang terlalu bersih; untuk *novel umum/sastra/misteri*, rencanakan pula strategi waktu non-linear atau akhir yang menyisakan residu ambiguitas moral.
 
 ### 6. Pilih bentuk karya (*form*)
 

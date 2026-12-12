@@ -46,12 +46,18 @@ Bukan sekadar mencari kesalahan, melainkan mendiagnosis naskah dari sudut pandan
 - Apakah ada jeda santai setelah pertarungan atau adegan balasan telak, lalu kembali menegang setelahnya?
 - Apakah panjang bab sejalan dengan target *pacing* (web novel Indonesia umumnya **1.100–2.000 kata per bab**)?
 
-### 6. Diagnosis Rasa Manusia / Kehilangan Kendali (Terasa ditulis manusia asli?)
+### 6. Diagnosis Rasa Manusia / Kehilangan Kendali & Geometri Naratif (Terasa ditulis manusia asli?)
 - Apakah emosi terlalu "rata/seimbang" (semua bereaksi wajar, tidak ada yang benar-benar lepas kendali, obsesif, atau kesakitan)?
 - Apakah konflik terlalu "bersih" (salah paham → klarifikasi → damai, kurang eskalasi yang makin berantakan)?
 - Apakah kalimat terlalu "mulus" (tanpa variasi panjang-pendek, jeda, atau ungkapan terputus)?
 - Apakah tokoh terlalu "normal" (tidak ada tindakan irasional seperti "tahu salah tetap dilakukan" / nekat)?
 - Apakah nada terlalu "netral" (tidak ada bias atau sudut pandang personal)?
+- **Audit Makro StoryScope (Anti-Konvergensi AI):**
+  - *Jejaring Subalur:* Apakah cerita terjebak di jalur tunggal tanpa subalur independen yang memotong atau memengaruhi alur utama?
+  - *Kompleksitas Waktu:* Apakah urutan kejadian 100% datar kronologis tanpa elipsis adegan, *flashback* fungsional, atau penyingkapan tertunda?
+  - *Tema Implisit:* Apakah narator atau tokoh menyimpulkan pesan moral/tema secara blak-blakan (*over-explaining*)?
+  - *Ambiguitas & Residu:* Apakah penyelesaian terlalu rapi dan adil tanpa residu biaya emosional atau pertanyaan menggantung (sesuaikan bobot dengan jenis genre: web novel komersial tetap utamakan *payoff* tegas, sedangkan fiksi umum/sastra dorong ambiguitas lebih kuat)?
+  - *Jebakan Sensasi Tubuh & Sidik Jari Model:* Apakah emosi melulu ditunjukkan lewat gejala fisik klise (*dada sesak, napas tertahan, keringat dingin*), atau muncul bias khas model seperti eskalasi datar dengan epilog penenang, *dream sequence* berlebih, rumor serba guna, serta tumpukan deskripsi fisik luar?
 - Uji satu kalimat: Apakah bacaannya lebih mirip **buku panduan** atau **catatan emosi**? Jika terlalu mirip buku panduan → pakai skill `human-novel-writing` untuk menambah tekstur manusiawi dan pembersihan pola AI (rujuk `references/human-texture.md`).
 - Jika ingin **kuantifikasi** hingga "Indeks Nuansa AI X/10 + kalimat mana saja yang mengurangi poin" → pakai `human-novel-writing` (bagian `aidetect`: kepadatan perumpamaan / pola kalimat berulang beruntun / fluktuasi panjang kalimat / sebaran paragraf / pengulangan kata emosi tinggi; lihat `references/ai-detector.md`).
 
@@ -65,6 +71,7 @@ Bukan sekadar mencari kesalahan, melainkan mendiagnosis naskah dari sudut pandan
 【Foreshadowing】Daftar tunggu bayar + benang yang diduga terlupakan
 【Tokoh】Masalah keluar dari watak tokoh (OOC) atau kekuatan antagonis
 【Pacing】Bagian mana yang perlu dilonggarkan / dikencangkan + cek kepadatan kata per bab
+【Rasa Manusia & Geometri Naratif】Subalur / variasi waktu / tema implisit / residu ambiguitas / bebas sensasi tubuh klise & sidik jari model
 【Prioritas Revisi】Bagian mana yang paling cepat mendongkrak hasil jika diperbaiki dulu
 ```
 
@@ -595,7 +602,7 @@ Proyek cerita harus sudah ada (dibuat melalui `novel-orchestrator` bagian `story
 - `premise:` / `counter-premise:` tinggal di frontmatter `story.md` dan menjadi sumber kebenaran tunggal untuk tema cerita; pelacakan tema di `plot/_index.md` tetap memetakan tema ke alur dan bab seperti biasa.
 - Nilai `arc-type` tokoh berformat kebab-case dari himpunan tetap (`change-positive`, `change-negative`, `flat`); `lie`, `truth`, dan `ghost-wound` berupa string satu baris.
 - ID motif berformat kebab-case dan dilacak di daftar motif dengan status `planned` / `planted` / `paid-off`.
-- Tema didramatisasi melalui pilihan dan konsekuensi. Jangan pernah menambahkan pidato tokoh, ringkasan narasi, atau ceramah mentor yang *menjelaskan* tema demi menjawab temuan audit — rombak pilihan dan tindakannya sebagai gantinya.
+- Tema didramatisasi melalui pilihan dan konsekuensi. Jangan pernah menambahkan pidato tokoh, ringkasan narasi, atau ceramah mentor yang *menjelaskan* tema demi menjawab temuan audit — rombak pilihan dan tindakannya sebagai gantinya. Sesuai temuan *StoryScope*, AI cenderung melakukan *over-explaining* tema dan memaksakan penutup moral yang terlalu rapi: biarkan ketegangan nilai menyisakan gesekan atau pertanyaan terbuka yang lahir organik dari harga pilihan tokoh.
 
 ## Pemeliharaan CLI
 

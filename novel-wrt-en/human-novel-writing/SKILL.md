@@ -75,6 +75,16 @@ Standing reference for all requests to draft, rewrite, audit, or edit English-la
 3. Do full character names appear only at introductions or formal moments?
 4. Does dialogue sound like real human speech for each speaker rather than scripted exposition?
 5. Does the chapter end on action, tension, or an earned emotional beat (never a moralizing summary)?
+6. Does the story structure escape flat AI defaults (active subplot friction, intentional time/ellipsis variety where genre-appropriate, implicit theme without lecturing, and emotion unchained from repetitive bodily clichés)?
+
+### G. Narrative Geometry & Story Rarity (Macro-Structure)
+Polishing sentence diction alone is not enough when the underlying plot geometry still clusters in AI's safe "average" band (~0.49 rarity percentile vs. ~0.71 for human fiction in *StoryScope* research). To make narrative structure read human-authored:
+1. **Anti-Single-Track Plotting:** Never let an entire volume run on one frictionless plot rail; maintain at least one independent subplot whose agenda interrupts, complicates, or undercuts the main line.
+2. **Temporal Complexity & Ellipsis:** Break flat *"wake up → travel → clash → resolve → sleep"* linearity. Use asymmetric flashbacks, withheld context, or scene ellipsis (cutting past routine buildup straight into fallout) where suited to the book.
+3. **Keep Theme Implicit:** Never distill the moral or thematic thesis into a character speech, closing reflection, or narrator takeaway.
+4. **Conflict Residue & Moral Ambiguity:** Not every confrontation needs a tidy, fair settlement. In commercial web serials, keep action payoffs crisp while leaving relational friction or unpaid emotional costs; in general, psychological, literary, or mystery fiction, lean further into moral ambiguity and open interpretive tension.
+5. **Avoid the Bodily-Sensation Cliché Trap:** Don't translate every feeling into stock physical symptoms (*tightening chest, breath they didn't know they were holding, cold sweat, white knuckles*); balance physical beats with misfocused cognitive reactions, trivial distractions, or blunt, understated admissions.
+6. **Counter Model-Specific Fingerprints:** Watch for flat event escalation with soothing epilogues, crutch dream sequences or plot-driving rumor loops, and stacked external physical descriptions pasted onto every entrance.
 
 ---
 
@@ -108,6 +118,14 @@ Section **1** defines *how to fix* mechanical prose; this section measures **how
 
 > ⚠️ These are **practical heuristics**, not rigid word-by-word math: scan for frequency **per 1,000 words**, spot consecutive clusters, and target the highest-density sections first.
 
+### Five Macro Narrative-Geometry Checks (StoryScope)
+For full chapters or multi-chapter sweeps (mark `N/A` on short excerpts under ~500 words):
+1. **Subplot Presence:** An independent subplot or side-agenda actively collides with or complicates the main spine (no 100% single-track rail).
+2. **Temporal & Information Complexity:** Meaningful ellipsis, functional flashbacks, or POV information gaps instead of flat chronological step-by-step march.
+3. **Implicit Theme:** Zero narrator sermons, moral wrap-ups, or characters explaining the story's thesis aloud.
+4. **Unresolved Residue:** Conflicts leave real emotional/relational friction, character bias, or open cost rather than tidy alignment-safe reconciliation.
+5. **Expression Balance & Model Fingerprints:** Emotion is not carried solely by stock physiological clichés (*chest tightened, breath hitched*); free of flat escalation + neat epilogue, cheap dream sequences, or repetitive external character descriptions.
+
 ### AI-Tell Index (0–10; Higher = Needs More Revision)
 Consecutive identical sentence structures and flat sentence-length variance carry the heaviest weight because they break human cadence fastest:
 - **0–3 Human-Grade:** Natural imperfections, ready for polish/release
@@ -121,6 +139,7 @@ Word count: __  AI-Tell Index: __/10  One-line verdict: ...
 
 Indicators (Actual vs Threshold): Simile density / Consecutive patterns / Sentence variance / Paragraph mix /
 Emotion clichés / Adverbs & filters / Tricolons / Transitions & punctuation — mark each ✓/⚠/✗
+Macro Geometry (StoryScope): Independent subplot / Time-ellipsis variety / Implicit theme / Conflict residue / Anti-sensory-cliché & model tells — mark each ✓/⚠/✗/N/A
 
 [Flagged Locations] (down to paragraph/sentence)
 ① Paragraph _: "original line" → 4 consecutive Subject+Verb openers → suggested fix
@@ -130,7 +149,7 @@ Emotion clichés / Adverbs & filters / Tricolons / Transitions & punctuation —
 
 ### Diagnostic Principles
 - **Map locations before scoring:** The score exists to locate what needs rewriting, not to grade for its own sake.
-- **Match format & genre:** Fast-paced web serials and thrillers naturally favor brisk sentences and tighter pacing—short rhythmic lines ≠ AI; the test is **intentional cadence shifts and varied sentence length**.
+- **Match format & genre:** Fast-paced web serials and thrillers naturally favor brisk sentences and tighter pacing—short rhythmic lines ≠ AI; the test is **intentional cadence shifts and varied sentence length**. Apply macro geometry checks with the same lane awareness: commercial serials still prioritize decisive payoff momentum, while general, mystery, and literary fiction thrive on higher structural ambiguity and non-linearity.
 - **Diagnose first, edit second:** Once the scan finishes, execute revisions using Sections **1** & **4** of this skill or `dialogue-and-emotion`.
 
 ---

@@ -26,11 +26,12 @@ Jangan beri tahu pembaca "apa yang kurasakan", melainkan tampilkan "apa yang ter
 3. **Ganti**: Gantikan kalimat blak-blakan itu dengan 1–2 detail konkret, tambahkan satu baris makna tersirat bila perlu, dan **hapus kalimat "Aku sangat X"**. Berikan perbandingan "Asli → Revisi".
 
 ### Menulis Adegan Baru
-Tulis langsung melalui 6 jalur (ambil dari `show-emotion.md`, pilih 1–2 yang paling tepat):
-Mimik/ekspresi mikro · Gerakan kecil · Reaksi fisiologis · Subteks dialog · Penopang benda/lingkungan (secukupnya) · Ruang jeda.
+Tulis langsung melalui 7 jalur (ambil dari `show-emotion.md`, pilih 1–2 yang paling tepat):
+Mimik/ekspresi mikro · Gerakan kecil · Reaksi fisiologis (hemat; hindari klise berulang) · Subteks dialog/pengalihan topik · Penopang benda/lingkungan (secukupnya) · Ruang jeda · Respons kognitif salah fokus / pengakuan batin kering.
 
 ## Aturan Baku
 - **1–2 detail tepat sudah cukup**, jangan menumpuk lima gerakan sekaligus (menumpuk malah terkesan lebay dan berbau AI).
+- **Waspadai Jebakan Sensasi Tubuh Klise (*Sensory Cliché Trap*)**: Riset *StoryScope* menunjukkan model AI modern justru terdeteksi karena **terlalu sering menerjemahkan setiap emosi menjadi gejala fisik berulang** (*dada mengencang, napas tertahan, keringat dingin, buku jari memutih*). Imbangi dengan reaksi kognitif salah fokus, obrolan remeh di tengah krisis, atau pengakuan lugas yang kering.
 - **Tahan diri**: Emosi orang dewasa sering dipendam; makin tertahan, makin menusuk (terutama adegan menyayat hati di kanal wanita). "Aku capek" jauh lebih pedih daripada meraung.
 - **Latar lingkungan harus konkret dan ringan**, jangan berubah menjadi "majas tanpa alasan" ("Teh di cangkir itu sudah lama dingin, dan dia tetap tak menyentuhnya" jauh lebih baik daripada "hatinya bagai diiris sembilu").
 - Ritme super cepat (adegan tarung / tamparan balik bertempo cepat) boleh lebih lugas sesuai adegan, tidak harus selalu tersamar.

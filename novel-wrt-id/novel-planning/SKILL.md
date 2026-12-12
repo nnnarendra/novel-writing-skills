@@ -196,7 +196,7 @@ Kolom `premise` di `story.md` adalah gagasan pengendali (nilai + penyebab), buka
 
 ### 5. Tetapkan taruhan (*stakes*)
 
-Tulis taruhan pada tiga tingkat (lihat `references/premise-tests.md`): eksternal (apa yang hilang di dunia nyata cerita), relasional (siapa yang hilang atau dikhianati), dan internal (menjadi seperti apa tokoh utama jika gagal). Minimal dua tingkat harus konkret dan personal.
+Tulis taruhan pada tiga tingkat (lihat `references/premise-tests.md`): eksternal (apa yang hilang di dunia nyata cerita), relasional (siapa yang hilang atau dikhianati), dan internal (menjadi seperti apa tokoh utama jika gagal). Minimal dua tingkat harus konkret dan personal. Tetapkan pula **kalibrasi kelangkaan naratif (*StoryScope*)** sesuai sasaran karya: untuk *web novel komersial*, jaga kepuasan aksi tetap tegas namun siapkan minimal satu subalur independen yang menggesek plot utama dan hindari solusi konflik yang terlalu bersih; untuk *novel umum/sastra/misteri*, rencanakan pula strategi waktu non-linear atau akhir yang menyisakan residu ambiguitas moral.
 
 ### 6. Pilih bentuk karya (*form*)
 
@@ -278,7 +278,8 @@ Kembangkan topik menjadi *outline* berlapis yang siap dieksekusi, sehingga seria
 - **Konflik Inti**: Konflik utama yang membentang sepanjang buku (Tokoh utama vs. apa)
 - **Busur Pertumbuhan (*Arc*)**: Lompatan kekuatan/pola pikir tokoh utama dari A ke Z (bertahap); sekaligus tetapkan **sistem kekuatan / skala tempur** (simpan di arsip untuk mencegah lonjakan kekuatan tak masuk akal; lihat `revision-and-continuity` bagian `memory` / `references/project-memory.md`)
 - **Perencanaan Klimaks Besar**: Satu klimaks level jilid setiap 60.000–120.000 kata (pengungkapan identitas / pembalikan faksi / pembuktian telak terhadap tokoh besar)
-- **Akhir Cerita (*Endgame*)**: Gambaran penutup + jawaban atas misteri utama plot
+- **Akhir Cerita (*Endgame*)**: Gambaran penutup + jawaban atas misteri utama plot (untuk fiksi reguler/sastra, boleh sengaja menyisakan residu ambiguitas alih-alih penutup yang serba manis)
+- **Peta Subalur Independen (*Anti-Single-Track*)**: Rencanakan minimal 1–2 subalur tokoh pendukung/faksi yang berjalan mandiri dan sewaktu-waktu memotong atau memperkeruh plot utama (menghindari pola AI yang ~79% hanya memakai satu jalur plot lurus)
 - **Tabel Induk *Foreshadowing***: ID + bab penanaman → bab pembayaran + tingkat kepentingan (kunci mencegah akhir cerita berantakan)
 
 ### Lapisan 2: Outline Jilid (Tiap Jilid = Satu Lingkaran Momen Pemuas yang Utuh)
@@ -309,6 +310,7 @@ Untuk setiap bab, berikan:
 - **Aliran Momen Pemuas Tidak Terputus**: Periksa apakah ada pelepasan emosi atau momen pemuas minimal setiap 2–3 bab; untuk gaya platform ritme cepat seperti Fizzo/Fanqie, wajib ada di setiap bab.
 - **Setiap *Foreshadowing* Harus Terbayar**: Setiap *hook* atau petunjuk yang ditanam harus punya rencana pembayaran di tabel induk.
 - **Napas *Pacing***: Setelah ketegangan puncak (pertarungan / pembalikan keadaan), beri jeda singkat yang santai (keseharian / romansa), lalu kencangkan lagi.
+- **Anti-Konvergensi Struktural (*StoryScope*)**: Hindari rantai bab yang selalu berpola *"masalah → analisis cepat → beres bersih"*. Sesuai genre, selipkan gangguan subalur, elipsis adegan, atau konsekuensi yang belum tuntas agar cerita tidak terjebak di titik tengah rata-rata AI. Web novel komersial tetap mengutamakan kejelasan progres dan *payoff*, sedangkan fiksi umum/sastra/misteri didorong memaksimalkan kompleksitas waktu dan ambiguitas.
 
 ## Langkah Selanjutnya
 *Outline* bab sudah siap → gunakan skill `chapter-drafting` (bagian `expand`) untuk menulis naskah; ingin memperkuat momen pemuas tertentu → gunakan skill `dialogue-and-emotion` (bagian `shuangdian`); cek retensi pembaca → skill `editorial-and-review` (bagian `review`); cek konsistensi logika/linimasa/kekuatan di novel panjang → skill `revision-and-continuity` (bagian `continuity`).
@@ -351,7 +353,7 @@ Proyek cerita harus sudah ada (dibuat melalui skill `novel-orchestrator` bagian 
 
 1. Baca `story.md` untuk mengetahui genre, tema, dan `form` (`novel`, `novella`, `novelette`, `short-story`, `flash`, `serial`, `picture-book`, `chapter-book`, `poetry-collection`). Kumpulan puisi tidak memiliki *beat* plot: gunakan skill `genre-and-adaptation` (bagian `verse-craft`) untuk itu. Untuk `short-story` dan `flash`, gunakan `references/short-story-form.md` alih-alih lembar *beat* (*beat sheet*) multibabak.
 2. Rujuk `references/structure-models.md` untuk melihat pilihan model struktur yang tersedia.
-3. Rekomendasikan struktur berdasarkan genre (standarnya struktur tiga babak jika belum jelas). Jika pengguna ingin merancang seluruh buku dari atas ke bawah sebelum menulis draft, atau meminta Metode Snowflake, ikuti `references/snowflake.md` di atas struktur yang dipilih.
+3. Rekomendasikan struktur berdasarkan genre (standarnya struktur tiga babak jika belum jelas). Jika pengguna ingin merancang seluruh buku dari atas ke bawah sebelum menulis draft, atau meminta Metode Snowflake, ikuti `references/snowflake.md` di atas struktur yang dipilih. Untuk cerita non-komersial atau misteri/drama psikologis, tawarkan pula kompleksitas temporal (kilas balik asimetris, elipsis peristiwa, atau urutan adegan tak linear alih-alih kronologi datar dari awal sampai akhir).
 4. Perbarui kolom `structure` pada frontmatter `plot/_index.md`.
 5. Isi bagian struktur cerita dengan lembar *beat* (*beat sheet*).
 6. Ketika *outline* sudah menentukan bab mana yang membawa suatu *beat*, catat pada kolom `beat` bab tersebut (lihat *Mencatat Beat pada Bab*).

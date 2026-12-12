@@ -17,7 +17,7 @@ Proyek cerita harus sudah ada (dibuat melalui skill `story-init`). Pastikan deng
 
 1. Baca `story.md` untuk mengetahui genre, tema, dan `form` (`novel`, `novella`, `novelette`, `short-story`, `flash`, `serial`, `picture-book`, `chapter-book`, `poetry-collection`). Kumpulan puisi tidak memiliki *beat* plot: gunakan `verse-craft` untuk itu. Untuk `short-story` dan `flash`, gunakan `references/short-story-form.md` alih-alih *beat sheet* multibabak.
 2. Rujuk `references/structure-models.md` untuk melihat pilihan model struktur yang tersedia.
-3. Rekomendasikan struktur berdasarkan genre (standarnya struktur tiga babak jika belum jelas). Jika pengguna ingin merancang seluruh buku dari atas ke bawah sebelum menulis draf, atau meminta Metode Snowflake, ikuti `references/snowflake.md` di atas struktur yang dipilih.
+3. Rekomendasikan struktur berdasarkan genre (standarnya struktur tiga babak jika belum jelas). Jika pengguna ingin merancang seluruh buku dari atas ke bawah sebelum menulis draf, atau meminta Metode Snowflake, ikuti `references/snowflake.md` di atas struktur yang dipilih. Untuk cerita non-komersial atau misteri/drama psikologis, tawarkan pula kompleksitas temporal (kilas balik asimetris, elipsis peristiwa, atau urutan adegan tak linear alih-alih kronologi datar dari awal sampai akhir).
 4. Perbarui kolom `structure` pada frontmatter `plot/_index.md`.
 5. Isi bagian struktur cerita dengan *beat sheet*.
 6. Ketika *outline* sudah menentukan bab mana yang membawa suatu *beat*, catat pada kolom `beat` bab tersebut (lihat *Mencatat Beat pada Bab*).

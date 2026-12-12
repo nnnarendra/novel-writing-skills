@@ -36,7 +36,7 @@ Tokoh web novel tidak harus rumit, tetapi wajib **mudah diingat, melayani momen 
 - **Ciri Khas**: Satu label yang membuat pembaca ingat (kalimat andalan / kebiasaan / nilai hidup unik)
 - **Daya Imersi**: Segmen pembaca pria (*aksi/progresi*) umumnya menuntut pembaca merasa "ingin menjadi dirinya atau melihatnya menang"; segmen pembaca wanita (*romansa/intrik*) umumnya menuntut pembaca merasa "ingin merasakan posisinya atau tersentuh oleh relasinya" (rujuk `references/channel-guide.md`)
 - **Agensi Diri**: Tokoh utama harus mengambil keputusan sendiri, bukan disetir pasif oleh keunggulan khususnya
-- **Satu Sisi Irasional (Rasa Manusia)**: Beri tokoh utama satu obsesi, sifat keras kepala, atau nekat mempertaruhkan segalanya—"tahu salah tapi tetap dilakukan" membuatnya terasa hidup; terlalu kalkulatif dan sempurna = terasa seperti buatan AI (rujuk skill `human-novel-writing`)
+- **Satu Sisi Irasional & Anti-Alignment Bias (Rasa Manusia)**: Beri tokoh utama satu obsesi, bias emosional, keputusan egois, atau sifat keras kepala—"tahu salah tapi tetap dilakukan" tanpa langsung bertobat atau berdamai dalam satu paragraf membuatnya terasa hidup; tokoh yang terlalu kalkulatif, sopan secara moral, dan selalu mengambil opsi optimal terasa seperti buatan AI (rujuk skill `human-novel-writing`)
 - **Busur Perkembangan (*Arc*)**: Bagaimana sifat dan pola pikirnya berubah dari awal hingga akhir (bukan sekadar makin kuat)
 - **Kecocokan Keunggulan Khusus**: Sinergi antara kepribadian dan keunggulan khusus miliknya (lihat bagian `goldfinger` pada skill ini dan `references/goldfinger-types.md`)
 
@@ -47,7 +47,7 @@ Tokoh web novel tidak harus rumit, tetapi wajib **mudah diingat, melayani momen 
 - **Eskalasi Bertahap**: Antagonis kecil → antagonis menengah → bos besar, naik tingkat perlahan
 
 ### Tokoh Pendukung / Pasangan Tokoh
-- Tokoh pendukung harus punya fungsi (penggerak plot / pembanding / pencair suasana), jangan sekadar alat plot tanpa ciri khas
+- Tokoh pendukung harus punya fungsi (penggerak plot / pembanding / pencair suasana) sekaligus **agenda atau subalur aktif di luar orbit tokoh utama**, jangan hanya menunggu di panggung sebagai alat plot
 - Pasangan tokoh membutuhkan "ketegangan relasi": kesalahpahaman / jurang status / ritme saling mendekat (untuk pendalaman relasi, lihat skill `dialogue-and-emotion`)
 
 ## Output: Kartu Tokoh

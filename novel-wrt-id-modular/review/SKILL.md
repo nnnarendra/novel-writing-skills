@@ -41,12 +41,18 @@ Bukan sekadar mencari kesalahan, melainkan mendiagnosis naskah dari sudut pandan
 - Apakah terus-terusan tegang atau terus-terusan datar?
 - Apakah ada jeda santai setelah ketegangan/pembuktian, lalu kembali menegang setelahnya?
 
-### 6. Diagnosis Rasa Manusia / Kehilangan Kendali (Terasa ditulis manusia asli?)
+### 6. Diagnosis Rasa Manusia / Kehilangan Kendali & Geometri Naratif (Terasa ditulis manusia asli?)
 - Apakah emosi terlalu "rata/seimbang" (semua bereaksi wajar, tidak ada yang benar-benar lepas kendali, obsesif, atau kesakitan)?
 - Apakah konflik terlalu "bersih" (salah paham → klarifikasi → damai, kurang eskalasi yang makin berantakan)?
 - Apakah kalimat terlalu "mulus" (tanpa variasi panjang-pendek, jeda, atau ungkapan terputus)?
 - Apakah tokoh terlalu "normal" (tidak ada tindakan irasional seperti "tahu salah tetap dilakukan" / nekat)?
 - Apakah nada terlalu "netral" (tidak ada bias atau sudut pandang personal)?
+- **Audit Makro StoryScope (Anti-Konvergensi AI):**
+  - *Jejaring Subalur:* Apakah cerita terjebak di jalur tunggal tanpa subalur independen yang memotong atau memengaruhi alur utama?
+  - *Kompleksitas Waktu:* Apakah urutan kejadian 100% datar kronologis tanpa elipsis adegan, *flashback* fungsional, atau penyingkapan tertunda?
+  - *Tema Implisit:* Apakah narator atau tokoh menyimpulkan pesan moral/tema secara blak-blakan (*over-explaining*)?
+  - *Ambiguitas & Residu:* Apakah penyelesaian terlalu rapi dan adil tanpa residu biaya emosional atau pertanyaan menggantung (sesuaikan bobot dengan jenis genre: web novel komersial tetap utamakan *payoff* tegas, sedangkan fiksi umum/sastra dorong ambiguitas lebih kuat)?
+  - *Jebakan Sensasi Tubuh & Sidik Jari Model:* Apakah emosi melulu ditunjukkan lewat gejala fisik klise (*dada sesak, napas tertahan, keringat dingin*), atau muncul bias khas model seperti eskalasi datar dengan epilog penenang, *dream sequence* berlebih, rumor serba guna, serta tumpukan deskripsi fisik luar?
 - Uji satu kalimat: Apakah bacaannya lebih mirip **buku panduan** atau **catatan emosi**? Jika terlalu mirip buku panduan → pakai skill `human-novel-writing` untuk menghidupkan prosa organik, variasi emosi, dan menghilangkan pola mekanis AI (rujuk `references/human-texture.md`).
 - Jika ingin **kuantifikasi** hingga "Indeks Aroma AI X/10 + kalimat mana saja yang mengurangi poin" → pakai `aidetect` (kepadatan metafora / pola kalimat berulang beruntun / fluktuasi panjang kalimat / sebaran paragraf / pengulangan kata emosi tinggi; lihat `references/ai-detector.md`).
 
@@ -75,6 +81,9 @@ Masalah OOC atau kekuatan antagonis
 
 ### Pacing
 Bagian mana yang perlu dilonggarkan / dikencangkan
+
+### Rasa Manusia & Geometri Naratif
+Subalur / variasi waktu / tema implisit / residu ambiguitas / bebas sensasi tubuh klise & sidik jari model
 
 ### Prioritas Revisi
 Bagian mana yang paling cepat mendongkrak hasil jika diperbaiki dulu

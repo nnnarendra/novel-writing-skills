@@ -46,12 +46,18 @@ Rather than merely hunting for errors, this workflow diagnoses a manuscript from
 - Is there a deliberate decompression beat after a major fight or payoff scene before tension ramps back up?
 - Does chapter word count align with the target pacing (e.g., **1,500–3,000 words per chapter** for English web serials, or **2,000–4,500 words** for commercial genre novels)?
 
-### 6. Human Texture / Loss-of-Control Diagnostics (Does It Feel Human-Written?)
+### 6. Human Texture / Loss-of-Control & Narrative Geometry Diagnostics (Does It Feel Human-Written?)
 - Are emotions overly "balanced/measured" (everyone reacts reasonably; no one loses control, obsesses, or lashes out in pain)?
 - Are conflicts overly "tidy" (misunderstanding → polite clarification → reconciliation, lacking messy escalation)?
 - Are sentences overly "smooth" (lacking short-long rhythm variation, pauses, or broken speech)?
 - Are characters overly "sensible" (no irrational choices like acting desperately despite knowing better)?
 - Is the narrative voice overly "neutral" (lacking personal bias, slant, or distinct POV filtering)?
+- **StoryScope Macro-Structure Checks (Anti-AI Convergence):**
+  - *Subplot Web:* Is the draft locked onto a single track with zero independent subplots colliding against the main spine?
+  - *Temporal Complexity:* Does time march 100% chronologically flat with no scene ellipsis, functional flashbacks, or withheld reveals?
+  - *Implicit vs. Over-Explained Theme:* Does the narrator or cast explicitly state the moral/thematic takeaway?
+  - *Ambiguity & Unresolved Residue:* Are conflicts tied off too neatly without lingering emotional cost or moral grayness (calibrate by lane—commercial serials still deliver decisive payoffs, whereas literary/general/mystery work tolerates deeper open endings)?
+  - *Sensory Clichés & Model Fingerprints:* Does emotion lean heavily on repetitive bodily sensations (*tight chest, hitched breath, white knuckles*), or exhibit model tells such as flat escalation with soothing epilogues, crutch dream sequences, gossip/rumor plot loops, or excessive external character descriptions?
 - One-sentence litmus test: Does it read more like an **instruction manual** or an **emotional record**? If it reads like a manual → use `human-novel-writing` to restore human texture and strip AI patterns (see `references/human-texture.md`).
 - If you need **quantified scoring** ("AI Feel Index X/10 + exact offending sentences") → use `human-novel-writing` (`aidetect` section: simile/metaphor density, consecutive identical sentence structures, sentence-length variance, paragraph distribution, and high-emotion word repetition; see `references/ai-detector.md`).
 
@@ -65,6 +71,7 @@ Rather than merely hunting for errors, this workflow diagnoses a manuscript from
 [Foreshadowing] Pending payoffs + threads likely forgotten
 [Characters] Out-of-character (OOC) moments or weak antagonist pressure
 [Pacing] Where to tighten or breathe + chapter word count density check
+[Human Texture & Narrative Geometry] Subplots / time complexity / implicit theme / unresolved residue / anti-sensory-cliché & model tells
 [Revision Priority] Which fixes will lift reader retention fastest
 ```
 
@@ -595,7 +602,7 @@ A story project must exist (via `novel-orchestrator` `story-init` section). Char
 - `premise:` / `counter-premise:` live in `story.md` frontmatter and serve as the single source of truth for the story's theme; `plot/_index.md` theme tracking continues to map themes to plots and chapters as usual.
 - Character `arc-type` values are kebab-case from the fixed set (`change-positive`, `change-negative`, `flat`); `lie`, `truth`, and `ghost-wound` are single-line strings.
 - Motif IDs are kebab-case and tracked in the motif ledger with status `planned` / `planted` / `paid-off`.
-- Theme is dramatized through choice and consequence. Never add a character speech, narrator summary, or mentor lecture that *explains* the theme to satisfy an audit finding—redesign the choice and its outcome instead.
+- Theme is dramatized through choice and consequence. Never add a character speech, narrator summary, or mentor lecture that *explains* the theme to satisfy an audit finding—redesign the choice and its outcome instead. Per *StoryScope* findings, LLMs heavily over-explain themes and force tidy moral wrap-ups: let value tension leave real friction or an unresolved question born from the cost of the character's choice.
 
 ## CLI Maintenance
 

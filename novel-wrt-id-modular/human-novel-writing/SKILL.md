@@ -83,3 +83,15 @@ Acuan tetap (*standing reference*) untuk seluruh permintaan menulis, menulis ula
 3. Apakah nama lengkap tokoh hanya muncul di perkenalan/situasi formal?
 4. Apakah dialog terdengar seperti obrolan manusia nyata dan bukan naskah *dubbing*?
 5. Apakah bab ditutup dengan aksi/ketegangan (bukan rangkuman moral)?
+6. Apakah struktur cerita keluar dari pola datar AI (ada subalur aktif/friksi samping, variasi waktu bila sesuai genre, tema implisit, dan emosi tidak melulu bertumpu pada sensasi fisik klise)?
+
+---
+
+## 5. Geometri Naratif & Kelangkaan Cerita (Level Makro / StoryScope)
+Membersihkan kalimat saja belum cukup jika struktur ceritanya masih mengumpul di titik tengah "aman" AI (rata-rata kelangkaan ~0,49 vs manusia ~0,71 dalam riset *StoryScope*). Agar struktur terasa ditulis manusia:
+1. **Anti-Jalur-Tunggal:** Jangan biarkan satu volume berjalan 100% di satu rel plot; libatkan minimal satu subalur dengan agenda sendiri yang memotong atau memperkeruh plot utama.
+2. **Kompleksitas Waktu & Elipsis:** Hindari urutan datar *"bangun → pergi → konflik → beres → tidur"*. Gunakan kilas balik asimetris, informasi tertahan, atau elipsis adegan (melompati proses rutin langsung ke dampaknya) bila sesuai dengan kebutuhan bab.
+3. **Tema Tetap Implisit:** Dilarang memeras pesan moral atau tema cerita menjadi pidato tokoh, monolog refleksi penutup, atau kesimpulan narator.
+4. **Residu Konflik & Ambiguitas:** Tidak semua masalah harus selesai manis dan adil. Untuk web novel komersial, jaga *payoff* aksi tetap memuaskan tetapi sisakan friksi relasi atau biaya emosional yang belum lunas; untuk novel reguler/psikologis/sastra, dorong ambiguitas moral dan akhir terbuka.
+5. **Anti-Klise Sensasi Fisik:** Jangan selalu menerjemahkan emosi menjadi reaksi tubuh berulang (*dada sesak, napas tercekat, keringat dingin, buku jari memutih*); selingi dengan respons kognitif salah fokus, pengalihan topik sehari-hari, atau pengakuan batin yang kering dan lugas.
+6. **Koreksi Sidik Jari Model:** Waspadai eskalasi konflik yang datar dan epilog penenang yang terlalu rapi, hindari jalan pintas *dream sequence* atau rumor berulang sebagai penggerak plot utama, serta pangkas deskripsi fisik luar tokoh yang hanya menjadi tempelan.

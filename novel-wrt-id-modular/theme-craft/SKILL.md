@@ -45,7 +45,7 @@ Proyek cerita harus sudah ada (dibuat melalui skill `story-init`). Berkas tokoh 
 - `premise:` / `counter-premise:` tinggal di frontmatter `story.md` dan menjadi sumber kebenaran tunggal untuk tema cerita; pelacakan tema di `plot/_index.md` tetap memetakan tema ke alur dan bab seperti biasa.
 - Nilai `arc-type` tokoh berformat kebab-case dari himpunan tetap (`change-positive`, `change-negative`, `flat`); `lie`, `truth`, dan `ghost-wound` berupa string satu baris.
 - ID motif berformat kebab-case dan dilacak di daftar motif dengan status `planned` / `planted` / `paid-off`.
-- Tema didramatisasi melalui pilihan dan konsekuensi. Jangan pernah menambahkan pidato tokoh, ringkasan narasi, atau ceramah mentor yang *menjelaskan* tema demi menjawab temuan audit — rombak pilihan dan tindakannya sebagai gantinya.
+- Tema didramatisasi melalui pilihan dan konsekuensi. Jangan pernah menambahkan pidato tokoh, ringkasan narasi, atau ceramah mentor yang *menjelaskan* tema demi menjawab temuan audit — rombak pilihan dan tindakannya sebagai gantinya. Sesuai temuan *StoryScope*, AI cenderung melakukan *over-explaining* tema dan memaksakan penutup moral yang terlalu rapi: biarkan ketegangan nilai menyisakan gesekan atau pertanyaan terbuka yang lahir organik dari harga pilihan tokoh.
 
 ## Pemeliharaan CLI
 

@@ -21,7 +21,8 @@ Kembangkan topik menjadi outline berlapis yang siap dieksekusi, sehingga serial 
 - **Konflik Inti**: Konflik utama yang membentang sepanjang buku (Tokoh utama vs. apa)
 - **Arc Pertumbuhan**: Lompatan kekuatan/pola pikir tokoh utama dari A ke Z (bertahap); sekaligus tetapkan **sistem kekuatan / skala konflik** (simpan di arsip untuk mencegah lonjakan kekuatan tak masuk akal; lihat `project-memory.md`)
 - **Perencanaan Klimaks Besar**: Satu klimaks level jilid setiap 100 ribu–200 ribu kata (pengungkapan identitas / pembalikan faksi / pembuktian di hadapan lawan besar)
-- **Akhir Cerita (Endgame)**: Gambaran penutup + jawaban atas misteri utama plot
+- **Akhir Cerita (Endgame)**: Gambaran penutup + jawaban atas misteri utama plot (untuk fiksi reguler/sastra, boleh sengaja menyisakan residu ambiguitas alih-alih penutup yang serba manis)
+- **Peta Subalur Independen (*Anti-Single-Track*)**: Rencanakan minimal 1–2 subalur tokoh pendukung/faksi yang berjalan mandiri dan sewaktu-waktu memotong atau memperkeruh plot utama (menghindari pola AI yang ~79% hanya memakai satu jalur plot lurus)
 - **Tabel Induk Foreshadowing**: ID + bab penanaman → bab pembayaran + tingkat kepentingan (ini kunci mencegah *ending* berantakan)
 
 ### Lapisan 2: Kerangka Jilid (Tiap Jilid = Satu Siklus Momen Pemuas Utuh)
@@ -52,6 +53,7 @@ Untuk setiap bab, berikan:
 - **Aliran Momen Pemuas Tidak Terputus**: Periksa apakah ada pelepasan emosi atau momen pemuas setiap 3 bab (atau di setiap bab untuk platform bertempo cepat).
 - **Setiap Foreshadowing Harus Terbayar**: Setiap *hook* atau petunjuk yang ditanam harus punya rencana pembayaran di tabel induk.
 - **Napas Pacing**: Setelah ketegangan (pertarungan / pembuktian), beri jeda singkat yang santai (keseharian / interaksi pasangan tokoh), lalu kencangkan lagi.
+- **Anti-Konvergensi Struktural (*StoryScope*)**: Hindari rantai bab yang selalu berpola *"masalah → analisis cepat → beres bersih"*. Sesuai genre, selipkan gangguan subalur, elipsis adegan, atau konsekuensi yang belum tuntas agar cerita tidak terjebak di titik tengah rata-rata AI. Web novel komersial tetap mengutamakan kejelasan progres dan *payoff*, sedangkan fiksi umum/sastra/misteri didorong memaksimalkan kompleksitas waktu dan ambiguitas.
 
 ## Langkah Selanjutnya
 Outline bab sudah siap → gunakan `expand` untuk menulis naskah; ingin memperkuat momen pemuas tertentu → gunakan `shuangdian`; cek retensi pembaca → `review`; cek konsistensi logika/linimasa/kekuatan di novel panjang → `continuity`.

@@ -50,11 +50,11 @@ Gunakan *hook* berikut sebagai titik pemeriksaan tetap. Ini adalah pengait konse
 9. **Plan Hook**: Bangun rencana cerita yang padat:
    - gangguan pertama muncul dalam 3 paragraf awal
    - tokoh utama mengambil pilihan aktif
-   - konflik mengalami eskalasi minimal 3 kali
-   - setiap adegan mengungkap satu fakta baru atau menutup satu jalan aman
-   - belokan akhir membingkai ulang pembukaan cerita
+   - konflik mengalami eskalasi minimal 3 kali (tanpa eskalasi datar)
+   - setiap adegan mengungkap satu fakta baru, memicu friksi subalur/waktu, atau menutup satu jalan aman
+   - belokan akhir membingkai ulang pembukaan cerita tanpa menutup semua hal secara manis atau menggurui
 10. **Draft Hook**: Tulis draf cerita pendek utuh sesuai `references/output-contract.md`.
-11. **Anti-AI Language Hook**: Terapkan `references/anti-ai-language.md`; tulis ulang narasi yang berpola formulaik sebelum diserahkan.
+11. **Anti-AI Language & Narrative Geometry Hook**: Terapkan standar `human-novel-writing` (baik level kalimat maupun Geometri Naratif *StoryScope*: tema implisit tanpa ceramah, hindari over-indexing sensasi fisik klise, hindari jalur tunggal tanpa friksi samping) dan `references/anti-ai-language.md`; tulis ulang narasi yang berpola formulaik sebelum diserahkan.
 12. **Quality Hook**: Periksa mandiri terhadap `references/quality-checklist.md` dan rubrik yang relevan di `references/genre-quality-rubric.md`. Revisi sebelum diserahkan jika cerita gagal pada aspek hook, hasrat tokoh, eskalasi, dialog, citra visual, pembalikan/suspens, jejak rasa akhir, kejelasan pembuka, atau bahasa anti-AI.
 13. **Feedback Hook**: Saat pengguna memberikan kritik, klasifikasikan mode kegagalannya terlebih dahulu sebelum menulis ulang. Jangan sekadar menambal paragraf yang ditunjuk.
 14. **Evolution Hook**: Promosikan umpan balik menjadi aturan skill permanen hanya jika berulang, bersinyal kuat, atau memperbaiki mode kegagalan yang dapat ditransfer ke cerita lain. Lihat `references/evolution-loop.md`.

@@ -75,6 +75,16 @@ Acuan tetap (*standing reference*) untuk seluruh permintaan menulis, menulis ula
 3. Apakah nama lengkap tokoh hanya muncul di perkenalan atau situasi formal?
 4. Apakah dialog terdengar seperti obrolan manusia nyata sesuai ragam tokoh dan bukan naskah *dubbing*?
 5. Apakah bab ditutup dengan aksi, ketegangan, atau gema emosi yang kuat (bukan rangkuman moral atau slogan)?
+6. Apakah struktur cerita keluar dari pola datar AI (ada subalur aktif atau friksi samping, variasi urutan waktu bila sesuai genre, tema tersirat tanpa ceramah, dan reaksi emosi tidak bergantung melulu pada sensasi fisik klise)?
+
+### G. Geometri Naratif & Kelangkaan Cerita (Level Makro)
+Membersihkan diksi saja belum cukup jika struktur ceritanya masih mengumpul di titik tengah "aman" AI (rata-rata persentil kelangkaan ~0,49 vs manusia ~0,71 dalam riset *StoryScope*). Agar struktur terasa ditulis manusia:
+1. **Anti-Jalur-Tunggal:** Jangan biarkan satu volume berjalan 100% di satu rel plot; libatkan minimal satu subalur dengan agenda sendiri yang memotong atau memperkeruh plot utama.
+2. **Kompleksitas Waktu & Elipsis:** Hindari urutan datar *"bangun → pergi → konflik → beres → tidur"*. Gunakan kilas balik asimetris, informasi tertahan, atau elipsis adegan (melompati proses rutin dan langsung masuk ke dampaknya) bila sesuai dengan kebutuhan bab.
+3. **Tema Tetap Implisit:** Dilarang memeras pesan moral atau tema cerita menjadi pidato tokoh, monolog refleksi, atau kalimat kesimpulan narator.
+4. **Residu Konflik & Ambiguitas:** Tidak semua masalah harus selesai manis dan adil. Untuk web novel komersial, jaga *payoff* aksi tetap memuaskan tetapi sisakan friksi relasi atau biaya emosional yang belum lunas; untuk novel reguler/psikologis/sastra, dorong ambiguitas moral dan akhir yang menyisakan ruang tafsir.
+5. **Anti-Klise Sensasi Fisik:** Jangan selalu menerjemahkan emosi menjadi reaksi tubuh berulang (*dada sesak, napas tercekat, keringat dingin, buku jari memutih*); selingi dengan respons kognitif yang salah fokus, pengalihan topik sehari-hari, atau pengakuan batin yang kering dan lugas.
+6. **Koreksi Sidik Jari Model:** Waspadai eskalasi konflik yang terlalu datar dan epilog yang mendamaikan keadaan secara instan, hindari jalan pintas *dream sequence* atau rumor berulang sebagai penggerak plot utama, serta pangkas deskripsi fisik luar tokoh yang hanya menjadi tempelan.
 
 ---
 
@@ -108,6 +118,14 @@ Bagian **1** memberi tahu "cara memperbaikinya", sedangkan bagian ini memberi ta
 
 > ⚠️ Ini adalah **aturan heuristik perkiraan**, bukan hitungan kaku kata demi kata: pindai untuk memperkirakan frekuensi **per 1.000 kata**, cari rentetan berurutan, dan pilih titik terpadat. Fokus pada **pemetaan lokasi + tren**.
 
+### Lima Cek Geometri Naratif (Level Makro / StoryScope)
+Untuk audit satu bab utuh atau beberapa bab sekaligus (gunakan `N/A` jika teks hanya cuplikan pendek <500 kata):
+1. **Kehadiran Subalur:** Ada gesekan atau perkembangan subalur independen, bukan jalur tunggal 100% lurus.
+2. **Variasi Waktu & Informasi:** Ada lompatan waktu/elipsis, *flashback* fungsional, atau perspektif terbatas yang tidak serba kronologis datar.
+3. **Keeksplisitan Tema:** Nol kalimat khotbah, ringkasan moral, atau tokoh yang menjelaskan tema cerita secara blak-blakan.
+4. **Ketidakrapian Resolusi:** Konflik meninggalkan biaya nyata, bias tokoh, atau sisa ganjalan (tidak langsung beres melalui klarifikasi manis).
+5. **Keseimbangan Ekspresi & Sidik Jari Model:** Emosi tidak melulu bertumpu pada sensasi fisik klise (*dada sesak, napas tertahan*); bebas dari eskalasi datar dengan epilog damai, *dream sequence* murahan, atau tumpukan deskripsi fisik luar.
+
 ### Indeks Nuansa AI (0–10, makin tinggi makin wajib direvisi)
 Pola kalimat identik berurutan dan variasi panjang kalimat memiliki bobot tertinggi karena paling merusak rasa manusiawi. Kategori:
 - **0–3 Seperti Manusia:** Sedikit cacat wajar, siap terbit
@@ -121,6 +139,7 @@ Jumlah kata: __  Indeks Nuansa AI: __/10  Kesimpulan satu kalimat: ...
 
 Indikator (Aktual vs Ambang Batas): Kepadatan perumpamaan / Kalimat identik berurutan / Variasi panjang kalimat / Distribusi paragraf /
 Kata emosi tinggi / Kata ekstrem & keterangan cara / Paralelisme tiga serangkai / Transisi-klimaks-tanda baca — tiap poin ✓/⚠/✗
+Geometri Naratif (Makro): Subalur independen / Variasi waktu-elipsis / Tema implisit / Residu konflik / Bebas sensasi tubuh klise & sidik jari model — tiap poin ✓/⚠/✗/N/A
 
 【Lokasi Pengurangan Skor】 (sampai kalimat/paragraf)
 ① Paragraf _: "kalimat asli" → 4 kalimat subjek+aksi berturut-turut → cara perbaiki
@@ -130,7 +149,7 @@ Kata emosi tinggi / Kata ekstrem & keterangan cara / Paralelisme tiga serangkai 
 
 ### Prinsip Diagnosis
 - **Petakan lokasi dulu baru beri skor:** Skor berfungsi menunjuk bagian mana yang harus diubah, bukan sekadar memberi nilai.
-- **Sesuaikan dengan platform & genre:** Web novel baca-cepat di ponsel memang memakai kalimat pendek dan *pacing* rapat—kalimat pendek yang rapat ≠ AI; kuncinya adalah **tetap ada variasi *pacing*, serta selingan kalimat patah dan kalimat panjang**.
+- **Sesuaikan dengan platform & genre:** Web novel baca-cepat di ponsel memang memakai kalimat pendek dan *pacing* rapat—kalimat pendek yang rapat ≠ AI; kuncinya adalah **tetap ada variasi *pacing*, serta selingan kalimat patah dan kalimat panjang**. Demikian pula untuk audit makro: web novel komersial tetap mengutamakan kepuasan *payoff*, sedangkan fiksi umum/sastra/misteri menuntut ambiguitas dan kompleksitas struktur yang lebih tinggi.
 - **Hanya mendiagnosis saat pemindaian:** Setelah laporan keluar, lakukan revisi mengacu pada Bagian **1** & **4** skill ini atau `dialogue-and-emotion`.
 
 ---

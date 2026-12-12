@@ -165,7 +165,7 @@ Setiap bab atau segmen fungsional harus mampu menjawab:
 - Siapa yang berubah di sini?
 - Apa yang bergerak maju di akhir segmen?
 
-Jika prosa hanya menumpuk konten tanpa menggeser situasi cerita, perlakukan bagian itu sebagai lemah secara struktural.
+Jika prosa hanya menumpuk konten tanpa menggeser situasi cerita, perlakukan bagian itu sebagai lemah secara struktural. Namun "bergerak maju" tidak berarti setiap adegan harus menutup konflik secara rapi: biarkan friksi subalur, informasi tertahan, tema yang tetap implisit, dan residu ketegangan ikut menggerakkan cerita agar tidak jatuh ke pola jalur tunggal AI.
 
 ### Lindungi Materi Pembawa Gaya Penulis
 

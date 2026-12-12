@@ -46,7 +46,7 @@ Tetapkan satu **sidik jari bahasa** untuk tiap tokoh utama: gaya (kasar / santun
 ## Prinsip
 - **Lisan > Baku**: "Cuma segini?" jauh lebih kuat daripada "Kekuatanmu hanya sebatas ini saja."
 - **Tersirat > Blak-blakan**: Kalimat yang menyimpan maksud di balik kata menciptakan ketegangan.
-- **Ruang Jeda > Menjelaskan Tuntas**: Jangan mengurai seluruh emosi sampai habis.
+- **Ruang Jeda > Menjelaskan Tuntas**: Jangan mengurai seluruh emosi sampai habis, dan jangan memaksakan dialog selalu berujung klarifikasi rapi atau pengucapan tema secara blak-blakan (biarkan kesalahpahaman, pengelakan, dan agenda terpisah tetap menggantung bila sesuai karakter).
 - **Satu Tokoh Satu Suara**: Basmi penyakit "semua tokoh satu nada".
 - Kutipan emas harus jarang dan tajam; terlalu banyak terkesan dibuat-buat.
 

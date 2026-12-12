@@ -26,7 +26,7 @@ Available in **English** (`novel-wrt-en/` — primary) and **Indonesian** (`nove
 
 | # | Skill | Scope |
 | :--- | :--- | :--- |
-| 01 | **`human-novel-writing`** | Natural, AI-free prose standards, quantitative AI-tell scanning, style sheets, line editing, and natural idiom/slang. |
+| 01 | **`human-novel-writing`** | Natural, AI-free prose standards, StoryScope macro narrative geometry, quantitative AI-tell scanning, style sheets, line editing, and natural idiom/slang. |
 | 02 | **`novel-planning`** | Ideation, premise workshopping, titles, opening hooks, outlining, and plot architecture. |
 | 03 | **`character-and-world`** | Character design & management, anti-cliché naming (Contemporary, East Asian, Western Fantasy), worldbuilding, protagonist edges, and research. |
 | 04 | **`chapter-drafting`** | Chapter & scene drafting, discovery drafting, prose expansion, co-writing, and model-agnostic external API/chat handoff. |

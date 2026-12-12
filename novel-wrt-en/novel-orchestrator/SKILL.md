@@ -184,7 +184,7 @@ Every chapter or functional beat must answer:
 - Who changes here?
 - What moves forward by the end of the segment?
 
-If prose merely accumulates words without shifting the story state, treat it as structurally weak.
+If prose merely accumulates words without shifting the story state, treat it as structurally weak. Yet "moving forward" does not mean neatly resolving every clash: let subplot friction, withheld context, implicit themes, and lingering tension propel the book rather than falling into frictionless single-track AI plotting.
 
 ### Protect Voice-Bearing Material
 
@@ -290,11 +290,11 @@ Use these checkpoints as steady conceptual anchors (not mandatory runtime APIs; 
 9. **Plan Hook**: Build a tight story plan:
    - first disruption lands within the opening 3 paragraphs
    - protagonist makes an active choice
-   - conflict escalates at least 3 times
-   - each scene reveals one new fact or closes one safe exit
-   - final turn reframes the opening
+   - conflict escalates at least 3 times (avoiding flat escalation)
+   - each scene reveals one new fact, introduces subplot/time friction, or closes one safe exit
+   - final turn reframes the opening without wrapping everything into a neat, preachy closure
 10. **Draft Hook**: Write the complete short story following `references/output-contract.md`.
-11. **Anti-AI Language Hook**: Apply `human-novel-writing` and `references/anti-ai-language.md`; rewrite formulaic AI phrasing before delivery.
+11. **Anti-AI Language & Narrative Geometry Hook**: Apply `human-novel-writing` (both sentence-level cleanup and *StoryScope* macro geometry: implicit theme without speeches, no bodily-sensation cliché spam, and non-single-track complication) and `references/anti-ai-language.md`; rewrite formulaic AI phrasing before delivery.
 12. **Quality Hook**: Self-audit against `references/quality-checklist.md` and the relevant rubric in `references/genre-quality-rubric.md`. Revise before delivering if the story falls short on hook, protagonist desire, escalation, dialogue, visual imagery, reversal/suspense, final aftertaste, opening clarity, or AI-slop cleanup.
 13. **Feedback Hook**: When the user gives critique, classify the failure mode first before rewriting. Never just patch the single paragraph pointed out.
 14. **Evolution Hook**: Promote feedback into permanent skill rules only when recurring, high-signal, or addressing a transferable failure mode across stories. See `references/evolution-loop.md`.

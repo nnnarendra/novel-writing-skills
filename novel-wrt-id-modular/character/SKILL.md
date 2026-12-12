@@ -19,7 +19,7 @@ Tokoh web novel tidak harus rumit, tetapi wajib **mudah diingat, melayani momen 
 - **Ciri Khas**: Satu label yang membuat pembaca ingat (kalimat andalan / kebiasaan / nilai hidup unik)
 - **Daya Imersi**: Kanal pria harus membuat pembaca "ingin menjadi dia"; kanal wanita harus membuat pembaca "ingin menjadi dia / dicintai seperti itu" (rujuk `references/channel-guide.md`)
 - **Agensi Diri**: Protagonis harus mengambil keputusan sendiri, bukan disetir pasif oleh keunggulan khusus tokoh utama
-- **Satu Sisi Irasional (Rasa Manusia)**: Beri protagonis satu obsesi, sifat keras kepala, atau nekat mempertaruhkan segalanya—"tahu salah tapi tetap dilakukan" membuatnya terasa hidup; terlalu waras = terlalu AI (rujuk skill `human-novel-writing`)
+- **Satu Sisi Irasional & Anti-Alignment Bias (Rasa Manusia)**: Beri protagonis satu obsesi, bias emosional, keputusan egois, atau sifat keras kepala—"tahu salah tapi tetap dilakukan" tanpa langsung bertobat atau berdamai dalam satu paragraf membuatnya terasa hidup; terlalu waras, sopan secara moral, dan kalkulatif = terasa seperti buatan AI (rujuk skill `human-novel-writing`)
 - **Busur Perkembangan**: Bagaimana sifat dan pola pikirnya berubah dari awal hingga akhir (bukan sekadar makin kuat)
 - **Kecocokan Keunggulan Khusus Tokoh Utama**: Sinergi antara kepribadian dan keunggulan khusus tokoh utama miliknya (rujuk skill `goldfinger` / `references/goldfinger-types.md`)
 
@@ -30,7 +30,7 @@ Tokoh web novel tidak harus rumit, tetapi wajib **mudah diingat, melayani momen 
 - **Eskalasi Bertahap**: Antagonis kecil → antagonis menengah → bos besar, naik tingkat perlahan
 
 ### Tokoh Pendukung / Pasangan Tokoh
-- Tokoh pendukung harus punya fungsi (penggerak plot / pembanding / pencair suasana), jangan sekadar alat plot tanpa ciri khas
+- Tokoh pendukung harus punya fungsi (penggerak plot / pembanding / pencair suasana) sekaligus **agenda atau subalur aktif di luar orbit protagonis**, jangan hanya menunggu di panggung sebagai alat plot
 - Pasangan tokoh butuh "ketegangan relasi": kesalahpahaman / jurang status / ritme saling mendekat
 
 ## Output: Kartu Tokoh
